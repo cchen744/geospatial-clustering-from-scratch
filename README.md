@@ -1,7 +1,7 @@
 # Geospatial Clustering & Vector Analysis
 
 Geometric computing and spatial analysis in Python, featuring a **from-scratch
-K-means implementation** applied to geotagged photo locations in New York City.
+K-means implementation** applied to geotagged photo locations across the United States.
 
 ## Highlights
 
@@ -16,10 +16,10 @@ K-means implementation** applied to geotagged photo locations in New York City.
 
 ## What the clustering shows
 
-Running the hand-written K-means on the NYC photo locations produces three spatially
-coherent groups: one very compact cluster, one moderately compact, and one more
-dispersed cluster with a few outliers — a clean demonstration that the from-scratch
-algorithm recovers real spatial structure.
+Running the hand-written K-means (k=3) on the geotagged photo locations cleanly
+separates them into three US metro clusters — West Coast, Midwest, and Northeast —
+each with different compactness and a handful of outliers, a clear demonstration that
+the from-scratch algorithm recovers real spatial structure.
 
 ## Quick start
 
@@ -33,7 +33,7 @@ jupyter notebook spatial_clustering.ipynb
 | Path | Purpose |
 |------|---------|
 | `spatial_clustering.ipynb` | Full analysis: vector geometry, Shapely, GeoPandas, K-means |
-| `data/photo_locations_500.csv` | 500 geotagged photo locations (NYC) |
+| `data/photo_locations_500.csv` | 500 geotagged photo locations (across the US) |
 | `data/CityPop.csv` | World city population points used in the GeoPandas examples |
 
 ## Tech
